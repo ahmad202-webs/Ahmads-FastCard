@@ -1,0 +1,50 @@
+{
+  "header": {
+    "hm": "Home",
+    "cn": "Concat",
+    "ab": "About",
+    "su": "Sign Up"
+  },
+  "about": {
+    "1": "Our History"
+  },
+  "home": {
+    "a1": "Add to cart",
+    "a2": "View All",
+    "a3": "Best Selling Products",
+    "a4": "Categories",
+    "a5": "Browse By Category",
+    "a6": "Categories",
+    "a8": "Enhance Your Music Experience",
+    "a9": "Buy Now!",
+    "a10": "Explore Our Products",
+    "a11": "FREE AND FAST DELIVERY",
+    "a12": "Free delivery for all orders over $140"
+  },
+  "footer": {
+    "a1": "Exclusive",
+    "a2": "Subscribe",
+    "a3": "Get 10% off your first order",
+    "a4": "Enter your email",
+    "b1": "Support",
+    "b2": "111 Bijoy sarani, Dhaka,  DH 1515, Bangladesh.",
+    "b3": "exclusive@gmail.com",
+    "b4": "+88015-88888-9999",
+    "c1": "Account",
+    "c2": "My Account",
+    "c3": "Cart",
+    "c4": "Wishlist",
+    "c5": "Shop",
+    "d1": "Quick Link",
+    "d2": "Privacy Policy",
+    "d3": "Terms Of Use",
+    "d4": "FAQ",
+    "d5": "Contact",
+    "e1": "Social"
+  },
+  "contact": {
+    "a1": "Call To Us",
+    "a2":"We are available 24/7, 7 days a week. Phone: +8801611112222",
+    "a3":"Write To Us"
+  }
+}
